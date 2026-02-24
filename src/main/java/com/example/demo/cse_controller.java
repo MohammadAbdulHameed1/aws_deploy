@@ -11,6 +11,6 @@ public class cse_controller {
 	}
 	@GetMapping("/cse")
 	public String disk2() {
-		return "Welcome to Home";
+		return "Welcome to aws";
 	}
 }
